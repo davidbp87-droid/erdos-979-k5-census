@@ -1,0 +1,7 @@
+python census 1e12 agrees: {1: 3274766, 2: 557, 3: 1} {1: 160, 2: 2250298051, 3: 876639080351}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/erdos-research/publish-979/code/verify.py", line 35, in <module>
+    assert sum(m*v for m,v in d['hist'].items())==d['tuples']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1
